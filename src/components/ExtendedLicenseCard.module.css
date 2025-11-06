@@ -1,0 +1,1315 @@
+/* Extended License Card Styles */
+
+/* Base license card */
+.licenseCard {
+  width: 340px;
+  height: 215px;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  border: 2px solid #ddd;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  display: flex;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Photo area */
+.photoArea {
+  width: 64px;
+  height: 85px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f0f0f0;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.photoAreaRight {
+  width: 64px;
+  height: 85px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f0f0f0;
+  flex-shrink: 0;
+  margin-left: 12px;
+  order: 2;
+}
+
+/* Content area */
+.contentArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.fields {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  font-size: 10px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldLabel {
+  font-weight: bold;
+  color: #333;
+  font-size: 8px;
+  text-transform: uppercase;
+}
+
+.fieldValue {
+  color: #000;
+  font-weight: 500;
+  font-size: 10px;
+}
+
+/* Security features */
+.hologram {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(0,0,0,0.1) 100%);
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.chip {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 20px;
+  height: 16px;
+  background: linear-gradient(45deg, #FFD700, #FFA500);
+  border-radius: 2px;
+  border: 1px solid #B8860B;
+}
+
+.magneticStripe {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: linear-gradient(90deg, #333 0%, #555 50%, #333 100%);
+}
+
+.barcode {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 40px;
+  height: 20px;
+  background: repeating-linear-gradient(
+    90deg,
+    #000 0px,
+    #000 1px,
+    #fff 1px,
+    #fff 2px
+  );
+  border: 1px solid #333;
+}
+
+/* Country-specific styles */
+
+/* Serbia */
+.serbia {
+  background: linear-gradient(135deg, #E6E6FA 0%, #D8BFD8 50%, #DDA0DD 100%);
+  color: #4B0082;
+  border: 2px solid #9370DB;
+}
+
+.serbia .header {
+  color: #4B0082;
+  background: rgba(147, 112, 219, 0.1);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.serbia .fieldLabel {
+  color: #663399;
+}
+
+.serbia .hologram {
+  background: radial-gradient(circle, rgba(147, 112, 219, 0.4) 0%, rgba(75, 0, 130, 0.2) 100%);
+}
+
+/* Australia Northern Territory */
+.australia_nt {
+  background: linear-gradient(135deg, #FF6B35 0%, #FFE5CC 50%, #FFA07A 100%);
+  color: #8B4513;
+  border: 2px solid #FF6B35;
+}
+
+.australia_nt .header {
+  color: #8B4513;
+  background: rgba(255, 107, 53, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.australia_nt .fieldLabel {
+  color: #A0522D;
+}
+
+.australia_nt .hologram {
+  background: radial-gradient(circle, rgba(255, 107, 53, 0.4) 0%, rgba(139, 69, 19, 0.2) 100%);
+}
+
+/* USA West Virginia */
+.usa_west_virginia {
+  background: linear-gradient(135deg, #003366 0%, #4682B4 50%, #87CEEB 100%);
+  color: #FFD700;
+  border: 2px solid #003366;
+}
+
+.usa_west_virginia .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_west_virginia .fieldLabel {
+  color: #F0E68C;
+}
+
+.usa_west_virginia .fieldValue {
+  color: #FFFFFF;
+}
+
+.usa_west_virginia .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(0, 51, 102, 0.2) 100%);
+}
+
+/* Luxembourg */
+.luxembourg {
+  background: linear-gradient(135deg, #FF6B9D 0%, #C1E7FF 50%, #FFB6C1 100%);
+  color: #003366;
+  border: 2px solid #FF6B9D;
+}
+
+.luxembourg .header {
+  color: #003366;
+  background: rgba(255, 107, 157, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.luxembourg .fieldLabel {
+  color: #2F4F4F;
+}
+
+.luxembourg .hologram {
+  background: radial-gradient(circle, rgba(255, 107, 157, 0.4) 0%, rgba(0, 51, 102, 0.2) 100%);
+}
+
+/* Israel */
+.israel {
+  background: linear-gradient(135deg, #0038A8 0%, #87CEEB 50%, #E0F6FF 100%);
+  color: #FFFFFF;
+  border: 2px solid #0038A8;
+  direction: rtl;
+  text-align: right;
+}
+
+.israel .header {
+  color: #FFFFFF;
+  background: rgba(255, 107, 53, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.israel .fieldLabel {
+  color: #F0F8FF;
+}
+
+.israel .photoAreaRight {
+  margin-left: 0;
+  margin-right: 12px;
+  order: -1;
+}
+
+.israel .contentArea {
+  text-align: right;
+}
+
+.israel .hologram {
+  background: radial-gradient(circle, rgba(255, 107, 53, 0.4) 0%, rgba(0, 56, 168, 0.2) 100%);
+}
+
+/* Tunisia */
+.tunisia {
+  background: linear-gradient(135deg, #C8102E 0%, #FFE4E6 50%, #FFCCCB 100%);
+  color: #FFFFFF;
+  border: 2px solid #C8102E;
+  direction: rtl;
+  text-align: right;
+}
+
+.tunisia .header {
+  color: #FFFFFF;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.tunisia .fieldLabel {
+  color: #FFE4E1;
+}
+
+.tunisia .photoAreaRight {
+  margin-left: 0;
+  margin-right: 12px;
+  order: -1;
+}
+
+.tunisia .contentArea {
+  text-align: right;
+}
+
+.tunisia .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(200, 16, 46, 0.2) 100%);
+}
+
+/* Cabo Verde */
+.cabo_verde {
+  background: linear-gradient(135deg, #003893 0%, #87CEEB 50%, #E0F6FF 100%);
+  color: #FFFFFF;
+  border: 2px solid #003893;
+}
+
+.cabo_verde .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.cabo_verde .fieldLabel {
+  color: #F0F8FF;
+}
+
+.cabo_verde .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(0, 56, 147, 0.2) 100%);
+}
+
+/* Uruguay */
+.uruguay {
+  background: linear-gradient(135deg, #0038A8 0%, #87CEEB 50%, #E0F6FF 100%);
+  color: #FFFFFF;
+  border: 2px solid #0038A8;
+}
+
+.uruguay .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.uruguay .fieldLabel {
+  color: #F0F8FF;
+}
+
+.uruguay .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(0, 56, 168, 0.2) 100%);
+}
+
+/* Mexico */
+.mexico {
+  background: linear-gradient(135deg, #006341 0%, #90EE90 50%, #98FB98 100%);
+  color: #FFFFFF;
+  border: 2px solid #006341;
+}
+
+.mexico .header {
+  color: #CE1126;
+  background: rgba(206, 17, 38, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.mexico .fieldLabel {
+  color: #F0FFF0;
+}
+
+.mexico .hologram {
+  background: radial-gradient(circle, rgba(206, 17, 38, 0.4) 0%, rgba(0, 99, 65, 0.2) 100%);
+}
+
+/* Peru */
+.peru {
+  background: linear-gradient(135deg, #C8102E 0%, #FFE4E6 50%, #FFCCCB 100%);
+  color: #FFFFFF;
+  border: 2px solid #C8102E;
+}
+
+.peru .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.peru .fieldLabel {
+  color: #FFE4E1;
+}
+
+.peru .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(200, 16, 46, 0.2) 100%);
+}
+
+/* Iraq */
+.iraq {
+  background: linear-gradient(135deg, #C8102E 0%, #FFE4E6 50%, #000000 100%);
+  color: #FFFFFF;
+  border: 2px solid #C8102E;
+  direction: rtl;
+  text-align: right;
+}
+
+.iraq .header {
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.iraq .fieldLabel {
+  color: #FFE4E1;
+}
+
+.iraq .photoAreaRight {
+  margin-left: 0;
+  margin-right: 12px;
+  order: -1;
+}
+
+.iraq .contentArea {
+  text-align: right;
+}
+
+.iraq .hologram {
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.4) 0%, rgba(200, 16, 46, 0.2) 100%);
+}
+
+/* Lesotho */
+.lesotho {
+  background: linear-gradient(135deg, #002868 0%, #87CEEB 50%, #009639 100%);
+  color: #FFFFFF;
+  border: 2px solid #002868;
+}
+
+.lesotho .header {
+  color: #FFFFFF;
+  background: rgba(0, 150, 57, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.lesotho .fieldLabel {
+  color: #F0F8FF;
+}
+
+.lesotho .hologram {
+  background: radial-gradient(circle, rgba(0, 150, 57, 0.4) 0%, rgba(0, 40, 104, 0.2) 100%);
+}
+
+/* Back side styles */
+.backSide {
+  background: linear-gradient(135deg, #f8f8f8 0%, #e0e0e0 100%);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.backSide .header {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.endorsements,
+.restrictions {
+  margin-bottom: 12px;
+}
+
+.endorsements h4,
+.restrictions h4 {
+  font-size: 10px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.endorsements p,
+.restrictions p {
+  font-size: 9px;
+  line-height: 1.3;
+  color: #555;
+}
+
+.signature {
+  border-top: 1px solid #333;
+  padding-top: 8px;
+  text-align: center;
+  font-size: 8px;
+  color: #666;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .licenseCard {
+    width: 300px;
+    height: 190px;
+    padding: 12px;
+  }
+  
+  .photoArea,
+  .photoAreaRight {
+    width: 56px;
+    height: 75px;
+  }
+  
+  .fields {
+    font-size: 9px;
+  }
+  
+  .fieldLabel {
+    font-size: 7px;
+  }
+  
+  .fieldValue {
+    font-size: 9px;
+  }
+}
+
+/* Animation effects */
+.licenseCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.hologram {
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.8; }
+}
+
+/* Print styles */
+@media print {
+  .licenseCard {
+    width: 3.375in;
+    height: 2.125in;
+    border: 1px solid #000;
+    box-shadow: none;
+    background: white !important;
+  }
+  
+  .hologram,
+  .chip {
+    display: none;
+  }
+}
+
+/* Additional European Countries */
+
+/* Malta */
+.malta {
+  background: linear-gradient(135deg, #D2691E 0%, #F5DEB3 50%, #DEB887 100%);
+  color: #FFFFFF;
+  border: 2px solid #D2691E;
+}
+
+.malta .header {
+  color: #FFFFFF;
+  background: rgba(139, 69, 19, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.malta .fieldLabel {
+  color: #FFF8DC;
+}
+
+.malta .hologram {
+  background: radial-gradient(circle, rgba(139, 69, 19, 0.4) 0%, rgba(210, 105, 30, 0.2) 100%);
+}
+
+/* Hungary */
+.hungary {
+  background: linear-gradient(135deg, #FFB6C1 0%, #FFFFFF 50%, #FFE4E1 100%);
+  color: #DC143C;
+  border: 2px solid #FFB6C1;
+}
+
+.hungary .header {
+  color: #DC143C;
+  background: rgba(220, 20, 60, 0.1);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.hungary .fieldLabel {
+  color: #B22222;
+}
+
+.hungary .hologram {
+  background: radial-gradient(circle, rgba(220, 20, 60, 0.4) 0%, rgba(255, 182, 193, 0.2) 100%);
+}
+
+/* Kosovo */
+.kosovo {
+  background: linear-gradient(135deg, #4169E1 0%, #87CEEB 50%, #E0F6FF 100%);
+  color: #FFD700;
+  border: 2px solid #4169E1;
+}
+
+.kosovo .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.kosovo .fieldLabel {
+  color: #FFFACD;
+}
+
+.kosovo .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(65, 105, 225, 0.2) 100%);
+}
+
+/* Bosnia and Herzegovina */
+.bosnia_herzegovina {
+  background: linear-gradient(135deg, #002868 0%, #4682B4 50%, #87CEEB 100%);
+  color: #FFD700;
+  border: 2px solid #002868;
+}
+
+.bosnia_herzegovina .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.bosnia_herzegovina .fieldLabel {
+  color: #FFFACD;
+}
+
+.bosnia_herzegovina .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(0, 40, 104, 0.2) 100%);
+}
+
+/* Switzerland */
+.switzerland {
+  background: linear-gradient(135deg, #FF0000 0%, #FFE4E1 50%, #FFFFFF 100%);
+  color: #FFFFFF;
+  border: 2px solid #FF0000;
+}
+
+.switzerland .header {
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.switzerland .fieldLabel {
+  color: #FFE4E1;
+}
+
+.switzerland .fieldValue {
+  color: #000000;
+}
+
+.switzerland .hologram {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, rgba(255, 0, 0, 0.2) 100%);
+}
+
+/* Sweden */
+.sweden {
+  background: linear-gradient(135deg, #006AA7 0%, #87CEEB 50%, #FECC00 100%);
+  color: #FFFFFF;
+  border: 2px solid #006AA7;
+}
+
+.sweden .header {
+  color: #FECC00;
+  background: rgba(254, 204, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.sweden .fieldLabel {
+  color: #F0F8FF;
+}
+
+.sweden .hologram {
+  background: radial-gradient(circle, rgba(254, 204, 0, 0.4) 0%, rgba(0, 106, 167, 0.2) 100%);
+}
+
+/* Spain */
+.spain {
+  background: linear-gradient(135deg, #FFB6C1 0%, #FFFFFF 50%, #FFE4E1 100%);
+  color: #AA151B;
+  border: 2px solid #FFB6C1;
+}
+
+.spain .header {
+  color: #AA151B;
+  background: rgba(170, 21, 27, 0.1);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.spain .fieldLabel {
+  color: #8B0000;
+}
+
+.spain .hologram {
+  background: radial-gradient(circle, rgba(170, 21, 27, 0.4) 0%, rgba(255, 182, 193, 0.2) 100%);
+}
+
+/* Asian Countries */
+
+/* Bangladesh */
+.bangladesh {
+  background: linear-gradient(135deg, #006A4E 0%, #90EE90 50%, #F42A41 100%);
+  color: #FFD700;
+  border: 2px solid #006A4E;
+}
+
+.bangladesh .header {
+  color: #FFD700;
+  background: rgba(244, 42, 65, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.bangladesh .fieldLabel {
+  color: #F0FFF0;
+}
+
+.bangladesh .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(0, 106, 78, 0.2) 100%);
+}
+
+/* Sri Lanka */
+.sri_lanka {
+  background: linear-gradient(135deg, #FF6600 0%, #FFE4B5 50%, #008000 100%);
+  color: #FFFFFF;
+  border: 2px solid #FF6600;
+}
+
+.sri_lanka .header {
+  color: #FFFFFF;
+  background: rgba(0, 128, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.sri_lanka .fieldLabel {
+  color: #FFE4E1;
+}
+
+.sri_lanka .hologram {
+  background: radial-gradient(circle, rgba(0, 128, 0, 0.4) 0%, rgba(255, 102, 0, 0.2) 100%);
+}
+
+/* Taiwan */
+.taiwan {
+  background: linear-gradient(135deg, #B22222 0%, #FFE4E1 50%, #FFD700 100%);
+  color: #FFFFFF;
+  border: 2px solid #B22222;
+}
+
+.taiwan .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.taiwan .fieldLabel {
+  color: #FFE4E1;
+}
+
+.taiwan .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(178, 34, 34, 0.2) 100%);
+}
+
+/* Turkey */
+.turkey {
+  background: linear-gradient(135deg, #E30A17 0%, #FFE4E6 50%, #FFD700 100%);
+  color: #FFFFFF;
+  border: 2px solid #E30A17;
+}
+
+.turkey .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.turkey .fieldLabel {
+  color: #FFE4E1;
+}
+
+.turkey .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(227, 10, 23, 0.2) 100%);
+}
+
+/* UAE */
+.uae {
+  background: linear-gradient(135deg, #FF0000 0%, #FFFFFF 50%, #008000 100%);
+  color: #000000;
+  border: 2px solid #FF0000;
+  direction: rtl;
+  text-align: right;
+}
+
+.uae .header {
+  color: #000000;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.uae .fieldLabel {
+  color: #333333;
+}
+
+.uae .photoAreaRight {
+  margin-left: 0;
+  margin-right: 12px;
+  order: -1;
+}
+
+.uae .contentArea {
+  text-align: right;
+}
+
+.uae .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(255, 0, 0, 0.2) 100%);
+}
+
+/* Uganda */
+.uganda {
+  background: linear-gradient(135deg, #FCDC00 0%, #000000 50%, #D90000 100%);
+  color: #000000;
+  border: 2px solid #FCDC00;
+}
+
+.uganda .header {
+  color: #000000;
+  background: rgba(252, 220, 0, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.uganda .fieldLabel {
+  color: #333333;
+}
+
+.uganda .fieldValue {
+  color: #000000;
+}
+
+.uganda .hologram {
+  background: radial-gradient(circle, rgba(217, 0, 0, 0.4) 0%, rgba(252, 220, 0, 0.2) 100%);
+}
+
+/* Tanzania */
+.tanzania {
+  background: linear-gradient(135deg, #00A651 0%, #90EE90 50%, #FCD116 100%);
+  color: #000000;
+  border: 2px solid #00A651;
+}
+
+.tanzania .header {
+  color: #000000;
+  background: rgba(252, 209, 22, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.tanzania .fieldLabel {
+  color: #2F4F4F;
+}
+
+.tanzania .hologram {
+  background: radial-gradient(circle, rgba(0, 166, 81, 0.4) 0%, rgba(252, 209, 22, 0.2) 100%);
+}
+
+/* Timor-Leste */
+.timor_leste {
+  background: linear-gradient(135deg, #DC143C 0%, #FFE4E6 50%, #FFD700 100%);
+  color: #FFFFFF;
+  border: 2px solid #DC143C;
+}
+
+.timor_leste .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.timor_leste .fieldLabel {
+  color: #FFE4E1;
+}
+
+.timor_leste .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(220, 20, 60, 0.2) 100%);
+}
+
+/* Tonga */
+.tonga {
+  background: linear-gradient(135deg, #C8102E 0%, #FFE4E6 50%, #003893 100%);
+  color: #FFFFFF;
+  border: 2px solid #C8102E;
+}
+
+.tonga .header {
+  color: #FFFFFF;
+  background: rgba(0, 56, 147, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.tonga .fieldLabel {
+  color: #FFE4E1;
+}
+
+.tonga .hologram {
+  background: radial-gradient(circle, rgba(0, 56, 147, 0.4) 0%, rgba(200, 16, 46, 0.2) 100%);
+}
+
+/* Guinea-Bissau */
+.guinea_bissau {
+  background: linear-gradient(135deg, #FCDC00 0%, #009E49 50%, #CE1126 100%);
+  color: #000000;
+  border: 2px solid #FCDC00;
+}
+
+.guinea_bissau .header {
+  color: #000000;
+  background: rgba(252, 220, 0, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.guinea_bissau .fieldLabel {
+  color: #2F4F4F;
+}
+
+.guinea_bissau .hologram {
+  background: radial-gradient(circle, rgba(0, 158, 73, 0.4) 0%, rgba(252, 220, 0, 0.2) 100%);
+}
+
+/* Afghanistan */
+.afghanistan {
+  background: linear-gradient(135deg, #000000 0%, #FF0000 50%, #009639 100%);
+  color: #FFFFFF;
+  border: 2px solid #000000;
+  direction: rtl;
+  text-align: right;
+}
+
+.afghanistan .header {
+  color: #FFFFFF;
+  background: rgba(0, 150, 57, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.afghanistan .fieldLabel {
+  color: #F0F0F0;
+}
+
+.afghanistan .photoAreaRight {
+  margin-left: 0;
+  margin-right: 12px;
+  order: -1;
+}
+
+.afghanistan .contentArea {
+  text-align: right;
+}
+
+.afghanistan .hologram {
+  background: radial-gradient(circle, rgba(255, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+/* US States */
+
+/* California */
+.usa_california {
+  background: linear-gradient(135deg, #FFD700 0%, #FF6347 50%, #000080 100%);
+  color: #000080;
+  border: 2px solid #FFD700;
+}
+
+.usa_california .header {
+  color: #000080;
+  background: rgba(255, 215, 0, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_california .fieldLabel {
+  color: #191970;
+}
+
+.usa_california .fieldValue {
+  color: #000080;
+}
+
+.usa_california .hologram {
+  background: radial-gradient(circle, rgba(178, 34, 34, 0.4) 0%, rgba(255, 215, 0, 0.2) 100%);
+}
+
+/* Texas */
+.usa_texas {
+  background: linear-gradient(135deg, #002868 0%, #4682B4 50%, #BF0A30 100%);
+  color: #FFFFFF;
+  border: 2px solid #002868;
+}
+
+.usa_texas .header {
+  color: #FFFFFF;
+  background: rgba(191, 10, 48, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_texas .fieldLabel {
+  color: #F0F8FF;
+}
+
+.usa_texas .hologram {
+  background: radial-gradient(circle, rgba(191, 10, 48, 0.4) 0%, rgba(0, 40, 104, 0.2) 100%);
+}
+
+/* Florida */
+.usa_florida {
+  background: linear-gradient(135deg, #FF6347 0%, #FFE4B5 50%, #228B22 100%);
+  color: #000000;
+  border: 2px solid #FF6347;
+}
+
+.usa_florida .header {
+  color: #000000;
+  background: rgba(34, 139, 34, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_florida .fieldLabel {
+  color: #2F4F4F;
+}
+
+.usa_florida .hologram {
+  background: radial-gradient(circle, rgba(34, 139, 34, 0.4) 0%, rgba(255, 99, 71, 0.2) 100%);
+}
+
+/* New York */
+.usa_new_york {
+  background: linear-gradient(135deg, #002868 0%, #4682B4 50%, #FFD700 100%);
+  color: #FFFFFF;
+  border: 2px solid #002868;
+}
+
+.usa_new_york .header {
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_new_york .fieldLabel {
+  color: #F0F8FF;
+}
+
+.usa_new_york .hologram {
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, rgba(0, 40, 104, 0.2) 100%);
+}
+
+/* New Jersey */
+.usa_new_jersey {
+  background: linear-gradient(135deg, #FFD700 0%, #000080 50%, #DC143C 100%);
+  color: #000080;
+  border: 2px solid #FFD700;
+}
+
+.usa_new_jersey .header {
+  color: #000080;
+  background: rgba(255, 215, 0, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_new_jersey .fieldLabel {
+  color: #191970;
+}
+
+.usa_new_jersey .fieldValue {
+  color: #000080;
+}
+
+.usa_new_jersey .hologram {
+  background: radial-gradient(circle, rgba(220, 20, 60, 0.4) 0%, rgba(255, 215, 0, 0.2) 100%);
+}
+
+/* Canada */
+
+/* Ontario */
+.canada_ontario {
+  background: linear-gradient(135deg, #FF0000 0%, #FFFFFF 50%, #000000 100%);
+  color: #000000;
+  border: 2px solid #FF0000;
+}
+
+.canada_ontario .header {
+  color: #000000;
+  background: rgba(255, 0, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.canada_ontario .fieldLabel {
+  color: #2F4F4F;
+}
+
+.canada_ontario .hologram {
+  background: radial-gradient(circle, rgba(255, 0, 0, 0.4) 0%, rgba(255, 255, 255, 0.2) 100%);
+}
+
+/* British Columbia */
+.canada_british_columbia {
+  background: linear-gradient(135deg, #003DA5 0%, #87CEEB 50%, #FFD320 100%);
+  color: #FFFFFF;
+  border: 2px solid #003DA5;
+}
+
+.canada_british_columbia .header {
+  color: #FFD320;
+  background: rgba(255, 211, 32, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.canada_british_columbia .fieldLabel {
+  color: #F0F8FF;
+}
+
+.canada_british_columbia .hologram {
+  background: radial-gradient(circle, rgba(255, 211, 32, 0.4) 0%, rgba(0, 61, 165, 0.2) 100%);
+}
+
+/* Myanmar */
+.myanmar {
+  background: linear-gradient(135deg, #FECC00 0%, #000080 50%, #CE1126 100%);
+  color: #000000;
+  border: 2px solid #FECC00;
+}
+
+.myanmar .header {
+  color: #000000;
+  background: rgba(254, 204, 0, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.myanmar .fieldLabel {
+  color: #2F4F4F;
+}
+
+.myanmar .hologram {
+  background: radial-gradient(circle, rgba(0, 150, 57, 0.4) 0%, rgba(254, 204, 0, 0.2) 100%);
+}
+
+/* US States - Additional */
+
+/* Massachusetts */
+.usa_massachusetts {
+  background: linear-gradient(135deg, #0066CC 0%, #87CEEB 50%, #003f7f 100%);
+  color: #FFFFFF;
+  border: 2px solid #0066CC;
+}
+
+.usa_massachusetts .header {
+  color: #FFFFFF;
+  background: rgba(0, 63, 127, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_massachusetts .fieldLabel {
+  color: #F0F8FF;
+}
+
+.usa_massachusetts .hologram {
+  background: radial-gradient(circle, rgba(0, 63, 127, 0.4) 0%, rgba(0, 102, 204, 0.2) 100%);
+}
+
+/* Maryland */
+.usa_maryland {
+  background: linear-gradient(135deg, #8B0000 0%, #FFE4E1 50%, #DC143C 100%);
+  color: #FFFFFF;
+  border: 2px solid #8B0000;
+}
+
+.usa_maryland .header {
+  color: #FFFFFF;
+  background: rgba(220, 20, 60, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_maryland .fieldLabel {
+  color: #FFE4E1;
+}
+
+.usa_maryland .hologram {
+  background: radial-gradient(circle, rgba(220, 20, 60, 0.4) 0%, rgba(139, 0, 0, 0.2) 100%);
+}
+
+/* Maine */
+.usa_maine {
+  background: linear-gradient(135deg, #228B22 0%, #90EE90 50%, #006400 100%);
+  color: #FFFFFF;
+  border: 2px solid #228B22;
+}
+
+.usa_maine .header {
+  color: #FFFFFF;
+  background: rgba(0, 100, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_maine .fieldLabel {
+  color: #F0FFF0;
+}
+
+.usa_maine .hologram {
+  background: radial-gradient(circle, rgba(0, 100, 0, 0.4) 0%, rgba(34, 139, 34, 0.2) 100%);
+}
+
+/* Louisiana */
+.usa_louisiana {
+  background: linear-gradient(135deg, #FF6347 0%, #FFE4E1 50%, #DC143C 100%);
+  color: #000000;
+  border: 2px solid #FF6347;
+}
+
+.usa_louisiana .header {
+  color: #000000;
+  background: rgba(220, 20, 60, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_louisiana .fieldLabel {
+  color: #2F4F4F;
+}
+
+.usa_louisiana .hologram {
+  background: radial-gradient(circle, rgba(220, 20, 60, 0.4) 0%, rgba(255, 99, 71, 0.2) 100%);
+}
+
+/* Idaho */
+.usa_idaho {
+  background: linear-gradient(135deg, #4682B4 0%, #87CEEB 50%, #1E90FF 100%);
+  color: #FFFFFF;
+  border: 2px solid #4682B4;
+}
+
+.usa_idaho .header {
+  color: #FFFFFF;
+  background: rgba(30, 144, 255, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.usa_idaho .fieldLabel {
+  color: #F0F8FF;
+}
+
+.usa_idaho .hologram {
+  background: radial-gradient(circle, rgba(30, 144, 255, 0.4) 0%, rgba(70, 130, 180, 0.2) 100%);
+}

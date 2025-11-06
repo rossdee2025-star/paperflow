@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia Images Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .image-test { margin: 20px 0; padding: 15px; border: 1px solid #ccc; }
+        img { max-width: 300px; height: auto; }
+        .status { font-weight: bold; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Wikipedia Driver License Images Test</h1>
+    
+    <div class="image-test">
+        <h3>China License</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Drving_Licence_of_PRC_C1D_20190606.jpg/640px-Drving_Licence_of_PRC_C1D_20190606.jpg" 
+             alt="Chinese License"
+             onload="this.nextElementSibling.innerHTML = '✅ Loaded Successfully'"
+             onerror="this.nextElementSibling.innerHTML = '❌ Failed to Load'">
+        <div class="status">Loading...</div>
+    </div>
+
+    <div class="image-test">
+        <h3>US License (Florida)</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Florida_Driver_License.png/640px-Florida_Driver_License.png" 
+             alt="Florida License"
+             onload="this.nextElementSibling.innerHTML = '✅ Loaded Successfully'"
+             onerror="this.nextElementSibling.innerHTML = '❌ Failed to Load'">
+        <div class="status">Loading...</div>
+    </div>
+
+    <div class="image-test">
+        <h3>UK License</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/UKdrivinglicencefull_dec2021.png/640px-UKdrivinglicencefull_dec2021.png" 
+             alt="UK License"
+             onload="this.nextElementSibling.innerHTML = '✅ Loaded Successfully'"
+             onerror="this.nextElementSibling.innerHTML = '❌ Failed to Load'">
+        <div class="status">Loading...</div>
+    </div>
+
+    <div class="image-test">
+        <h3>Japanese License</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Patente_giapponese_-_fronte.jpeg/640px-Patente_giapponese_-_fronte.jpeg" 
+             alt="Japanese License"
+             onload="this.nextElementSibling.innerHTML = '✅ Loaded Successfully'"
+             onerror="this.nextElementSibling.innerHTML = '❌ Failed to Load'">
+        <div class="status">Loading...</div>
+    </div>
+
+    <div class="image-test">
+        <h3>German License</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/DE_Licence_2013_Front.jpg/640px-DE_Licence_2013_Front.jpg" 
+             alt="German License"
+             onload="this.nextElementSibling.innerHTML = '✅ Loaded Successfully'"
+             onerror="this.nextElementSibling.innerHTML = '❌ Failed to Load'">
+        <div class="status">Loading...</div>
+    </div>
+
+    <script>
+        // Log all image load events
+        document.querySelectorAll('img').forEach((img, index) => {
+            img.addEventListener('load', () => {
+                console.log(`✅ Image ${index + 1} loaded:`, img.src);
+            });
+            img.addEventListener('error', () => {
+                console.error(`❌ Image ${index + 1} failed:`, img.src);
+            });
+        });
+    </script>
+</body>
+</html>
